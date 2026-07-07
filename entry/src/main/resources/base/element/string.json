@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Distance and fare tracker"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "Tracks distance, displacement and trip price via GPS"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "DistTracker"
+    },
+    {
+      "name": "location_reason",
+      "value": "GPS is used to measure distance traveled and displacement"
+    }
+  ]
+}

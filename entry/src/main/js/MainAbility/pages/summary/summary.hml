@@ -1,0 +1,62 @@
+<swiper class="container" index="0" vertical="true" loop="false">
+
+    <!-- screen 1: trip result + total -->
+    <div class="page">
+        <text class="title">TRIP DONE</text>
+        <div class="stat-row">
+            <text class="stat-label">DISTANCE</text>
+            <text class="stat-value">{{ distanceText }}</text>
+        </div>
+        <div class="stat-row">
+            <text class="stat-label">DISPLACEMENT</text>
+            <text class="stat-value">{{ displacementText }}</text>
+        </div>
+        <div class="stat-row">
+            <text class="stat-label">TIME</text>
+            <text class="stat-value">{{ elapsedText }}</text>
+        </div>
+        <div class="stat-row">
+            <text class="stat-label">TOTAL</text>
+            <text class="stat-price">{{ totalText }}</text>
+        </div>
+        <text class="breakdown">{{ breakdownText }}</text>
+        <div class="btn-holder">
+            <input type="button" class="btn btn-done" value="DONE" onclick="goHome"></input>
+        </div>
+        <text class="hint">SWIPE UP: SET PRICE</text>
+    </div>
+
+    <!-- screen 2: adjust pricing after the trip -->
+    <div class="page">
+        <text class="title">PRICE THIS TRIP</text>
+        <div class="set-row">
+            <input type="button" class="btn-adj" value="-" onclick="decRate" onlongpress="decRateBig"></input>
+            <div class="set-mid">
+                <text class="set-label">RATE / KM</text>
+                <text class="set-value">{{ rateText }}</text>
+            </div>
+            <input type="button" class="btn-adj" value="+" onclick="incRate" onlongpress="incRateBig"></input>
+        </div>
+        <div class="set-row">
+            <input type="button" class="btn-adj" value="-" onclick="decSur" onlongpress="decSurBig"></input>
+            <div class="set-mid">
+                <text class="set-label">TIME EXTRA</text>
+                <text class="set-value">{{ surAmtText }}</text>
+            </div>
+            <input type="button" class="btn-adj" value="+" onclick="incSur" onlongpress="incSurBig"></input>
+        </div>
+        <div class="set-row">
+            <input type="button" class="btn-adj" value="-" onclick="decMin"></input>
+            <div class="set-mid">
+                <text class="set-label">EVERY (MIN)</text>
+                <text class="set-value">{{ surMinText }}</text>
+            </div>
+            <input type="button" class="btn-adj" value="+" onclick="incMin"></input>
+        </div>
+        <div class="stat-row">
+            <text class="stat-label">TOTAL</text>
+            <text class="stat-price">{{ totalText }}</text>
+        </div>
+    </div>
+
+</swiper>

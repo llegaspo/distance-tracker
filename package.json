@@ -1,0 +1,9 @@
+{
+  "name": "distance-tracker-tests",
+  "private": true,
+  "type": "module",
+  "description": "Node test harness for the watch app's core logic. Not part of the .hap build (DevEco only packs entry/src/main).",
+  "scripts": {
+    "test": "node --test 'test/**/*.test.mjs'"
+  }
+}

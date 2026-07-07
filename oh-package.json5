@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.1.0",
+  "description": "Distance, displacement and fare tracker for Huawei lite wearables",
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}

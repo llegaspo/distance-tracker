@@ -1,0 +1,115 @@
+.container {
+    width: 100%;
+    height: 100%;
+}
+
+.page {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+}
+
+.title {
+    font-size: 26px;
+    color: #8a9199;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.stat-row {
+    width: 88%;
+    height: 44px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-label {
+    font-size: 18px;
+    color: #8a9199;
+}
+
+.stat-value {
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.stat-price {
+    font-size: 34px;
+    color: #ffd24d;
+}
+
+.breakdown {
+    font-size: 16px;
+    color: #5a6068;
+    text-align: center;
+    margin-top: 4px;
+}
+
+.btn-holder {
+    width: 100%;
+    height: 70px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.btn {
+    width: 220px;
+    height: 60px;
+    font-size: 28px;
+    border-radius: 30px;
+    color: #ffffff;
+}
+
+.btn-done {
+    background-color: #2456c8;
+}
+
+.hint {
+    font-size: 16px;
+    color: #5a6068;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.set-row {
+    width: 94%;
+    height: 78px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.set-mid {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+}
+
+.set-label {
+    font-size: 18px;
+    color: #8a9199;
+    text-align: center;
+}
+
+.set-value {
+    font-size: 32px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.btn-adj {
+    width: 72px;
+    height: 64px;
+    font-size: 34px;
+    border-radius: 32px;
+    background-color: #2b2f36;
+    color: #ffffff;
+}

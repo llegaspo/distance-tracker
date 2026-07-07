@@ -1,0 +1,13 @@
+/node_modules
+/oh_modules
+/.hvigor
+/.idea
+/.clangd
+/.cxx
+/local.properties
+**/build/
+*.hap
+*.p12
+*.cer
+*.p7b
+.DS_Store
